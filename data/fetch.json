@@ -1,0 +1,71 @@
+{"common_list":[{
+	"id":	"0x02",
+	"val":	"44.6",
+	"unit":	"F"
+}, {
+	"id":	"0x07",
+	"val":	"70%"
+}, {
+	"id":	"3",
+	"val":	"44.61",
+	"unit":	"F"
+}, {
+	"id":	"5",
+	"val":	"0.089 inHg"
+}, {
+	"id":	"0x03",
+	"val":	"35.4",
+	"unit":	"F"
+}, {
+	"id":	"0x0B",
+	"val":	"2.46 mph"
+}, {
+	"id":	"0x0C",
+	"val":	"4.03 mph"
+}, {
+	"id":	"0x19",
+	"val":	"14.32 mph"
+}, {
+	"id":	"0x15",
+	"val":	"0.01 W/m2"
+}, {
+	"id":	"0x17",
+	"val":	"1"
+}, {
+	"id":	"0x0A",
+	"val":	"156"
+}],"piezoRain":[{
+	"id":	"srain_piezo",
+	"val":	"0"
+}, {
+	"id":	"0x0D",
+	"val":	"0.00 in"
+}, {
+	"id":	"0x0E",
+	"val":	"0.01 in/Hr"
+}, {
+	"id":	"0x10",
+	"val":	"0.00 in"
+}, {
+	"id":	"0x11",
+	"val":	"4.51 in"
+}, {
+	"id":	"0x12",
+	"val":	"5.22 in"
+}, {
+	"id":	"0x13",
+	"val":	"5.29 in",
+	"battery":	"5",
+	"voltage":	"2.98"
+}],"wh25":[{
+	"intemp":	"64.9",
+	"unit":	"F",
+	"inhumi":	"64%",
+	"abs":	"29.91 inHg",
+	"rel":	"29.91 inHg"
+}],"debug":[{
+	"heap":	"101672",
+	"runtime":	"1507092",
+	"usr_interval":	"60",
+	"is_cnip":	false
+}]}
